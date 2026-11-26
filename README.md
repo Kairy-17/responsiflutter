@@ -137,8 +137,8 @@ Penyimpanan lokal diimplementasikan menggunakan package **`shared_preferences`**
    ```
 2. **Clone repositori**:
    ```bash
-   git clone <URL_REPO_GITHUB_ANDA>
-   cd "Responsi Flutter"
+   git clone https://github.com/Kairy-17/responsiflutter.git
+   cd responsiflutter
    ```
 3. **Unduh seluruh dependensi**:
    ```bash
