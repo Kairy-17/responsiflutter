@@ -46,3 +46,7 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Local Notes & Presentation Scripts
+SCRIPT_VIDEO_PRESENTASI.*
+PANDUAN_GIT_DAN_PENGUMPULAN.*

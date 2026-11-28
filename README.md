@@ -166,5 +166,3 @@ Penyimpanan lokal diimplementasikan menggunakan package **`shared_preferences`**
 
 - **Link Form Pengumpulan**: [Google Forms](https://forms.gle/vz5LUdPVZmJ2F5uKA)
 - **Batas Pengumpulan**: 26 November 2026, Pukul 10.00 Pagi
-- **Video Penjelasan**: Skrip panduan presentasi video tersedia di file [`SCRIPT_VIDEO_PRESENTASI.md`](SCRIPT_VIDEO_PRESENTASI.md).
-- **Panduan GitHub**: Panduan membuat repo dan upload kode tersedia di [`PANDUAN_GIT_DAN_PENGUMPULAN.md`](PANDUAN_GIT_DAN_PENGUMPULAN.md).
